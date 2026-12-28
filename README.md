@@ -9,6 +9,10 @@ I build the boring middle of machine learning: the part between a messy CSV and 
 <a href="https://linkedin.com/in/Bodhana23"><img src="./assets/button-linkedin.svg" height="40" alt="LinkedIn"></a>&nbsp;
 <a href="https://github.com/bodhana23?tab=repositories"><img src="./assets/button-repositories.svg" height="40" alt="Repositories"></a>
 
+## What I do
+
+<img src="./assets/what-i-do.svg" width="100%" alt="Train models: pipelines that turn messy data into ML. Build products: full-stack apps that people actually use. Run events: hackathons and local tech meetups.">
+
 ## What I work with
 
 <picture>
