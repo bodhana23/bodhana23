@@ -1,0 +1,51 @@
+name: Learn from visitors
+
+on:
+  issues:
+    types: [opened]
+  workflow_dispatch:
+
+# One lesson at a time. GitHub drops older queued runs, so every run
+# absorbs all open "teach:" issues, not only the one that started it.
+concurrency:
+  group: learn
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  learn:
+    if: github.event_name == 'workflow_dispatch' || startsWith(github.event.issue.title, 'teach:')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+
+      - name: Retrain
+        run: |
+          gh issue list --state open --limit 200 --json number,title,author > "$RUNNER_TEMP/issues.json"
+          python3 model/brain.py learn "$RUNNER_TEMP/issues.json" > "$RUNNER_TEMP/replies.json"
+
+      - name: Publish the new model
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add README.md assets model/points.csv
+          git diff --cached --quiet && exit 0
+          git commit -m "model: learn from visitors"
+          git pull --rebase
+          git push
+
+      - name: Reply
+        run: |
+          jq -c '.[]' "$RUNNER_TEMP/replies.json" | while read -r item; do
+            number=$(jq -r .number <<< "$item")
+            jq -r .body <<< "$item" | gh issue comment "$number" --body-file -
+            gh issue close "$number" < /dev/null
+          done

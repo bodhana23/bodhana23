@@ -1,193 +1,72 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+  <img src="./assets/hero-light.svg" alt="Bodhana Jayawickrama, software engineer intern at Torch Labs" width="100%">
+</picture>
+
+I build the boring middle of machine learning: the part between a messy CSV and something a person can click. Right now that's pipelines and product code at **Torch Labs**, while finishing my degree at the **University of Kelaniya**.
+
+[Email](mailto:jayawickramabodhana@gmail.com) · [LinkedIn](https://linkedin.com/in/Bodhana23) · [Repositories](https://github.com/bodhana23?tab=repositories)
+
+## This README is a neural network. Tell it it's wrong.
+
+It has learned to split this space into orange and blue. Big dots are where it's sure, small dots are where it isn't. **Click any square to disagree**, submit the issue that opens, and it retrains on your answer and redraws this page.
+
+<!-- board:start -->
 <div align="center">
-  <img src="./assets/banner.svg" alt="Bodhana Jayawickrama — software engineer intern at Torch Labs" width="100%" />
+<a href="https://github.com/bodhana23/bodhana23/issues/new?title=teach%3A+a1+blue&amp;body=The+model+thinks+a1+is+orange.+I+say+it+is+blue.%0A%0AJust+press+the+submit+button.+The+model+retrains+and+replies+here."><img src="./assets/field/a1.svg" width="12%" align="top" alt="a1: orange" title="a1 looks orange to me. Disagree?"></a><a href="https://github.com/bodhana23/bodhana23/issues/new?title=teach%3A+b1+blue&amp;body=The+model+thinks+b1+is+orange.+I+say+it+is+blue.%0A%0AJust+press+the+submit+button.+The+model+retrains+and+replies+here."><img src="./assets/field/b1.svg" width="12%" align="top" alt="b1: orange" title="b1 looks orange to me. Disagree?"></a><a href="https://github.com/bodhana23/bodhana23/issues/new?title=teach%3A+c1+blue&amp;body=The+model+thinks+c1+is+orange.+I+say+it+is+blue.%0A%0AJust+press+the+submit+button.+The+model+retrains+and+replies+here."><img src="./assets/field/c1.svg" width="12%" align="top" alt="c1: orange" title="c1 looks orange to me. Disagree?"></a><a href="https://github.com/bodhana23/bodhana23/issues/new?title=teach%3A+d1+blue&amp;body=The+model+thinks+d1+is+orange.+I+say+it+is+blue.%0A%0AJust+press+the+submit+button.+The+model+retrains+and+replies+here."><img src="./assets/field/d1.svg" width="12%" align="top" alt="d1: orange" title="d1 looks orange to me. Disagree?"></a><a href="https://github.com/bodhana23/bodhana23/issues/new?title=teach%3A+e1+blue&amp;body=The+model+thinks+e1+is+orange.+I+say+it+is+blue.%0A%0AJust+press+the+submit+button.+The+model+retrains+and+replies+here."><img src="./assets/field/e1.svg" width="12%" align="top" alt="e1: orange" title="e1 looks orange to me. Disagree?"></a><a href="https://github.com/bodhana23/bodhana23/issues/new?title=teach%3A+f1+blue&amp;body=The+model+thinks+f1+is+orange.+I+say+it+is+blue.%0A%0AJust+press+the+submit+button.+The+model+retrains+and+replies+here."><img src="./assets/field/f1.svg" width="12%" align="top" alt="f1: orange" title="f1 looks orange to me. Disagree?"></a><a href="https://github.com/bodhana23/bodhana23/issues/new?title=teach%3A+g1+blue&amp;body=The+model+thinks+g1+is+orange.+I+say+it+is+blue.%0A%0AJust+press+the+submit+button.+The+model+retrains+and+replies+here."><img src="./assets/field/g1.svg" width="12%" align="top" alt="g1: orange" title="g1 looks orange to me. Disagree?"></a><a href="https://github.com/bodhana23/bodhana23/issues/new?title=teach%3A+h1+blue&amp;body=The+model+thinks+h1+is+orange.+I+say+it+is+blue.%0A%0AJust+press+the+submit+button.+The+model+retrains+and+replies+here."><img src="./assets/field/h1.svg" width="12%" align="top" alt="h1: orange" title="h1 looks orange to me. Disagree?"></a><br>
+<a href="https://github.com/bodhana23/bodhana23/issues/new?title=teach%3A+a2+blue&amp;body=The+model+thinks+a2+is+orange.+I+say+it+is+blue.%0A%0AJust+press+the+submit+button.+The+model+retrains+and+replies+here."><img src="./assets/field/a2.svg" width="12%" align="top" alt="a2: orange" title="a2 looks orange to me. Disagree?"></a><a href="https://github.com/bodhana23/bodhana23/issues/new?title=teach%3A+b2+blue&amp;body=The+model+thinks+b2+is+orange.+I+say+it+is+blue.%0A%0AJust+press+the+submit+button.+The+model+retrains+and+replies+here."><img src="./assets/field/b2.svg" width="12%" align="top" alt="b2: orange" title="b2 looks orange to me. Disagree?"></a><a href="https://github.com/bodhana23/bodhana23/issues/new?title=teach%3A+c2+blue&amp;body=The+model+thinks+c2+is+orange.+I+say+it+is+blue.%0A%0AJust+press+the+submit+button.+The+model+retrains+and+replies+here."><img src="./assets/field/c2.svg" width="12%" align="top" alt="c2: orange" title="c2 looks orange to me. Disagree?"></a><a href="https://github.com/bodhana23/bodhana23/issues/new?title=teach%3A+d2+blue&amp;body=The+model+thinks+d2+is+orange.+I+say+it+is+blue.%0A%0AJust+press+the+submit+button.+The+model+retrains+and+replies+here."><img src="./assets/field/d2.svg" width="12%" align="top" alt="d2: orange" title="d2 looks orange to me. Disagree?"></a><a href="https://github.com/bodhana23/bodhana23/issues/new?title=teach%3A+e2+blue&amp;body=The+model+thinks+e2+is+orange.+I+say+it+is+blue.%0A%0AJust+press+the+submit+button.+The+model+retrains+and+replies+here."><img src="./assets/field/e2.svg" width="12%" align="top" alt="e2: orange" title="e2 looks orange to me. Disagree?"></a><a href="https://github.com/bodhana23/bodhana23/issues/new?title=teach%3A+f2+blue&amp;body=The+model+thinks+f2+is+orange.+I+say+it+is+blue.%0A%0AJust+press+the+submit+button.+The+model+retrains+and+replies+here."><img src="./assets/field/f2.svg" width="12%" align="top" alt="f2: orange" title="f2 looks orange to me. Disagree?"></a><a href="https://github.com/bodhana23/bodhana23/issues/new?title=teach%3A+g2+blue&amp;body=The+model+thinks+g2+is+orange.+I+say+it+is+blue.%0A%0AJust+press+the+submit+button.+The+model+retrains+and+replies+here."><img src="./assets/field/g2.svg" width="12%" align="top" alt="g2: orange" title="g2 looks orange to me. Disagree?"></a><a href="https://github.com/bodhana23/bodhana23/issues/new?title=teach%3A+h2+orange&amp;body=The+model+thinks+h2+is+blue.+I+say+it+is+orange.%0A%0AJust+press+the+submit+button.+The+model+retrains+and+replies+here."><img src="./assets/field/h2.svg" width="12%" align="top" alt="h2: blue" title="h2 looks blue to me. Disagree?"></a><br>
+<a href="https://github.com/bodhana23/bodhana23/issues/new?title=teach%3A+a3+blue&amp;body=The+model+thinks+a3+is+orange.+I+say+it+is+blue.%0A%0AJust+press+the+submit+button.+The+model+retrains+and+replies+here."><img src="./assets/field/a3.svg" width="12%" align="top" alt="a3: orange" title="a3 looks orange to me. Disagree?"></a><a href="https://github.com/bodhana23/bodhana23/issues/new?title=teach%3A+b3+blue&amp;body=The+model+thinks+b3+is+orange.+I+say+it+is+blue.%0A%0AJust+press+the+submit+button.+The+model+retrains+and+replies+here."><img src="./assets/field/b3.svg" width="12%" align="top" alt="b3: orange" title="b3 looks orange to me. Disagree?"></a><a href="https://github.com/bodhana23/bodhana23/issues/new?title=teach%3A+c3+orange&amp;body=The+model+thinks+c3+is+blue.+I+say+it+is+orange.%0A%0AJust+press+the+submit+button.+The+model+retrains+and+replies+here."><img src="./assets/field/c3.svg" width="12%" align="top" alt="c3: blue" title="c3 looks blue to me. Disagree?"></a><a href="https://github.com/bodhana23/bodhana23/issues/new?title=teach%3A+d3+orange&amp;body=The+model+thinks+d3+is+blue.+I+say+it+is+orange.%0A%0AJust+press+the+submit+button.+The+model+retrains+and+replies+here."><img src="./assets/field/d3.svg" width="12%" align="top" alt="d3: blue" title="d3 looks blue to me. Disagree?"></a><a href="https://github.com/bodhana23/bodhana23/issues/new?title=teach%3A+e3+blue&amp;body=The+model+thinks+e3+is+orange.+I+say+it+is+blue.%0A%0AJust+press+the+submit+button.+The+model+retrains+and+replies+here."><img src="./assets/field/e3.svg" width="12%" align="top" alt="e3: orange" title="e3 looks orange to me. Disagree?"></a><a href="https://github.com/bodhana23/bodhana23/issues/new?title=teach%3A+f3+blue&amp;body=The+model+thinks+f3+is+orange.+I+say+it+is+blue.%0A%0AJust+press+the+submit+button.+The+model+retrains+and+replies+here."><img src="./assets/field/f3.svg" width="12%" align="top" alt="f3: orange" title="f3 looks orange to me. Disagree?"></a><a href="https://github.com/bodhana23/bodhana23/issues/new?title=teach%3A+g3+orange&amp;body=The+model+thinks+g3+is+blue.+I+say+it+is+orange.%0A%0AJust+press+the+submit+button.+The+model+retrains+and+replies+here."><img src="./assets/field/g3.svg" width="12%" align="top" alt="g3: blue" title="g3 looks blue to me. Disagree?"></a><a href="https://github.com/bodhana23/bodhana23/issues/new?title=teach%3A+h3+orange&amp;body=The+model+thinks+h3+is+blue.+I+say+it+is+orange.%0A%0AJust+press+the+submit+button.+The+model+retrains+and+replies+here."><img src="./assets/field/h3.svg" width="12%" align="top" alt="h3: blue" title="h3 looks blue to me. Disagree?"></a><br>
+<a href="https://github.com/bodhana23/bodhana23/issues/new?title=teach%3A+a4+blue&amp;body=The+model+thinks+a4+is+orange.+I+say+it+is+blue.%0A%0AJust+press+the+submit+button.+The+model+retrains+and+replies+here."><img src="./assets/field/a4.svg" width="12%" align="top" alt="a4: orange" title="a4 looks orange to me. Disagree?"></a><a href="https://github.com/bodhana23/bodhana23/issues/new?title=teach%3A+b4+orange&amp;body=The+model+thinks+b4+is+blue.+I+say+it+is+orange.%0A%0AJust+press+the+submit+button.+The+model+retrains+and+replies+here."><img src="./assets/field/b4.svg" width="12%" align="top" alt="b4: blue" title="b4 looks blue to me. Disagree?"></a><a href="https://github.com/bodhana23/bodhana23/issues/new?title=teach%3A+c4+orange&amp;body=The+model+thinks+c4+is+blue.+I+say+it+is+orange.%0A%0AJust+press+the+submit+button.+The+model+retrains+and+replies+here."><img src="./assets/field/c4.svg" width="12%" align="top" alt="c4: blue" title="c4 looks blue to me. Disagree?"></a><a href="https://github.com/bodhana23/bodhana23/issues/new?title=teach%3A+d4+orange&amp;body=The+model+thinks+d4+is+blue.+I+say+it+is+orange.%0A%0AJust+press+the+submit+button.+The+model+retrains+and+replies+here."><img src="./assets/field/d4.svg" width="12%" align="top" alt="d4: blue" title="d4 looks blue to me. Disagree?"></a><a href="https://github.com/bodhana23/bodhana23/issues/new?title=teach%3A+e4+blue&amp;body=The+model+thinks+e4+is+orange.+I+say+it+is+blue.%0A%0AJust+press+the+submit+button.+The+model+retrains+and+replies+here."><img src="./assets/field/e4.svg" width="12%" align="top" alt="e4: orange" title="e4 looks orange to me. Disagree?"></a><a href="https://github.com/bodhana23/bodhana23/issues/new?title=teach%3A+f4+blue&amp;body=The+model+thinks+f4+is+orange.+I+say+it+is+blue.%0A%0AJust+press+the+submit+button.+The+model+retrains+and+replies+here."><img src="./assets/field/f4.svg" width="12%" align="top" alt="f4: orange" title="f4 looks orange to me. Disagree?"></a><a href="https://github.com/bodhana23/bodhana23/issues/new?title=teach%3A+g4+orange&amp;body=The+model+thinks+g4+is+blue.+I+say+it+is+orange.%0A%0AJust+press+the+submit+button.+The+model+retrains+and+replies+here."><img src="./assets/field/g4.svg" width="12%" align="top" alt="g4: blue" title="g4 looks blue to me. Disagree?"></a><a href="https://github.com/bodhana23/bodhana23/issues/new?title=teach%3A+h4+orange&amp;body=The+model+thinks+h4+is+blue.+I+say+it+is+orange.%0A%0AJust+press+the+submit+button.+The+model+retrains+and+replies+here."><img src="./assets/field/h4.svg" width="12%" align="top" alt="h4: blue" title="h4 looks blue to me. Disagree?"></a><br>
+<a href="https://github.com/bodhana23/bodhana23/issues/new?title=teach%3A+a5+blue&amp;body=The+model+thinks+a5+is+orange.+I+say+it+is+blue.%0A%0AJust+press+the+submit+button.+The+model+retrains+and+replies+here."><img src="./assets/field/a5.svg" width="12%" align="top" alt="a5: orange" title="a5 looks orange to me. Disagree?"></a><a href="https://github.com/bodhana23/bodhana23/issues/new?title=teach%3A+b5+orange&amp;body=The+model+thinks+b5+is+blue.+I+say+it+is+orange.%0A%0AJust+press+the+submit+button.+The+model+retrains+and+replies+here."><img src="./assets/field/b5.svg" width="12%" align="top" alt="b5: blue" title="b5 looks blue to me. Disagree?"></a><a href="https://github.com/bodhana23/bodhana23/issues/new?title=teach%3A+c5+orange&amp;body=The+model+thinks+c5+is+blue.+I+say+it+is+orange.%0A%0AJust+press+the+submit+button.+The+model+retrains+and+replies+here."><img src="./assets/field/c5.svg" width="12%" align="top" alt="c5: blue" title="c5 looks blue to me. Disagree?"></a><a href="https://github.com/bodhana23/bodhana23/issues/new?title=teach%3A+d5+orange&amp;body=The+model+thinks+d5+is+blue.+I+say+it+is+orange.%0A%0AJust+press+the+submit+button.+The+model+retrains+and+replies+here."><img src="./assets/field/d5.svg" width="12%" align="top" alt="d5: blue" title="d5 looks blue to me. Disagree?"></a><a href="https://github.com/bodhana23/bodhana23/issues/new?title=teach%3A+e5+orange&amp;body=The+model+thinks+e5+is+blue.+I+say+it+is+orange.%0A%0AJust+press+the+submit+button.+The+model+retrains+and+replies+here."><img src="./assets/field/e5.svg" width="12%" align="top" alt="e5: blue" title="e5 looks blue to me. Disagree?"></a><a href="https://github.com/bodhana23/bodhana23/issues/new?title=teach%3A+f5+orange&amp;body=The+model+thinks+f5+is+blue.+I+say+it+is+orange.%0A%0AJust+press+the+submit+button.+The+model+retrains+and+replies+here."><img src="./assets/field/f5.svg" width="12%" align="top" alt="f5: blue" title="f5 looks blue to me. Disagree?"></a><a href="https://github.com/bodhana23/bodhana23/issues/new?title=teach%3A+g5+orange&amp;body=The+model+thinks+g5+is+blue.+I+say+it+is+orange.%0A%0AJust+press+the+submit+button.+The+model+retrains+and+replies+here."><img src="./assets/field/g5.svg" width="12%" align="top" alt="g5: blue" title="g5 looks blue to me. Disagree?"></a><a href="https://github.com/bodhana23/bodhana23/issues/new?title=teach%3A+h5+orange&amp;body=The+model+thinks+h5+is+blue.+I+say+it+is+orange.%0A%0AJust+press+the+submit+button.+The+model+retrains+and+replies+here."><img src="./assets/field/h5.svg" width="12%" align="top" alt="h5: blue" title="h5 looks blue to me. Disagree?"></a><br>
+<a href="https://github.com/bodhana23/bodhana23/issues/new?title=teach%3A+a6+orange&amp;body=The+model+thinks+a6+is+blue.+I+say+it+is+orange.%0A%0AJust+press+the+submit+button.+The+model+retrains+and+replies+here."><img src="./assets/field/a6.svg" width="12%" align="top" alt="a6: blue" title="a6 looks blue to me. Disagree?"></a><a href="https://github.com/bodhana23/bodhana23/issues/new?title=teach%3A+b6+orange&amp;body=The+model+thinks+b6+is+blue.+I+say+it+is+orange.%0A%0AJust+press+the+submit+button.+The+model+retrains+and+replies+here."><img src="./assets/field/b6.svg" width="12%" align="top" alt="b6: blue" title="b6 looks blue to me. Disagree?"></a><a href="https://github.com/bodhana23/bodhana23/issues/new?title=teach%3A+c6+orange&amp;body=The+model+thinks+c6+is+blue.+I+say+it+is+orange.%0A%0AJust+press+the+submit+button.+The+model+retrains+and+replies+here."><img src="./assets/field/c6.svg" width="12%" align="top" alt="c6: blue" title="c6 looks blue to me. Disagree?"></a><a href="https://github.com/bodhana23/bodhana23/issues/new?title=teach%3A+d6+orange&amp;body=The+model+thinks+d6+is+blue.+I+say+it+is+orange.%0A%0AJust+press+the+submit+button.+The+model+retrains+and+replies+here."><img src="./assets/field/d6.svg" width="12%" align="top" alt="d6: blue" title="d6 looks blue to me. Disagree?"></a><a href="https://github.com/bodhana23/bodhana23/issues/new?title=teach%3A+e6+orange&amp;body=The+model+thinks+e6+is+blue.+I+say+it+is+orange.%0A%0AJust+press+the+submit+button.+The+model+retrains+and+replies+here."><img src="./assets/field/e6.svg" width="12%" align="top" alt="e6: blue" title="e6 looks blue to me. Disagree?"></a><a href="https://github.com/bodhana23/bodhana23/issues/new?title=teach%3A+f6+orange&amp;body=The+model+thinks+f6+is+blue.+I+say+it+is+orange.%0A%0AJust+press+the+submit+button.+The+model+retrains+and+replies+here."><img src="./assets/field/f6.svg" width="12%" align="top" alt="f6: blue" title="f6 looks blue to me. Disagree?"></a><a href="https://github.com/bodhana23/bodhana23/issues/new?title=teach%3A+g6+orange&amp;body=The+model+thinks+g6+is+blue.+I+say+it+is+orange.%0A%0AJust+press+the+submit+button.+The+model+retrains+and+replies+here."><img src="./assets/field/g6.svg" width="12%" align="top" alt="g6: blue" title="g6 looks blue to me. Disagree?"></a><a href="https://github.com/bodhana23/bodhana23/issues/new?title=teach%3A+h6+orange&amp;body=The+model+thinks+h6+is+blue.+I+say+it+is+orange.%0A%0AJust+press+the+submit+button.+The+model+retrains+and+replies+here."><img src="./assets/field/h6.svg" width="12%" align="top" alt="h6: blue" title="h6 looks blue to me. Disagree?"></a>
 </div>
+<!-- board:end -->
 
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A0A0A?style=for-the-badge&logo=linkedin&logoColor=A277FF)](https://linkedin.com/in/Bodhana23)
-[![Email](https://img.shields.io/badge/Email-0A0A0A?style=for-the-badge&logo=gmail&logoColor=A277FF)](mailto:jayawickramabodhana@gmail.com)
-[![Repos](https://img.shields.io/badge/Repositories-0A0A0A?style=for-the-badge&logo=github&logoColor=A277FF)](https://github.com/bodhana23?tab=repositories)
-![Views](https://komarev.com/ghpvc/?username=bodhana23&style=for-the-badge&color=A277FF&label=VIEWS)
-
-</div>
-
-<br/>
-
-## whoami
-
-I build the boring middle of machine learning — the part between a messy CSV and something a person can click. Right now that's pipelines and product code at **Torch Labs**, while finishing my degree at the **University of Kelaniya**.
-
-```python
-class Bodhana:
-    role     = "Software Engineer Intern @ Torch Labs"
-    studying = "University of Kelaniya"
-    stack    = ["Python", "TypeScript", "React", "Airflow", "PostgreSQL"]
-    learning = ["MLOps", "model deployment", "distributed systems"]
-
-    def open_to(self):
-        return ["open-source ML tooling", "developer productivity", "hackathon teams"]
-```
+<!-- status:start -->
+**Right now:** trained on 64 points, fits 100% of them, corrected by visitors 0 times. Nobody has argued with it yet. You could be first.
+<!-- status:end -->
 
 <details>
-<summary><b>A bit more, if you're curious</b></summary>
+<summary><b>How it works</b></summary>
 
-<br/>
+<br>
 
-- 🔬 Most of my work sits in two places: **supervised and unsupervised ML** on real, imperfect data, and **full-stack builds** where that work has to actually ship.
-- 🧰 I care more about pipelines that survive a rerun than notebooks that demo well once.
-- 🎪 I help organize hackathons and local tech events — usually the person debugging the projector at 2am.
-- 📬 The fastest way to reach me is email. I answer.
+1. Your click opens a pre-filled issue such as `teach: c4 blue`.
+2. A [GitHub Action](./.github/workflows/learn.yml) adds it to [points.csv](./model/points.csv). The small markers are my seed data, the large ones are visitors.
+3. [brain.py](./model/brain.py) retrains a 2-10-10-1 network from scratch. The backprop and Adam are written by hand, using only the Python standard library.
+4. It redraws the field, commits the result, and replies to tell you whether you changed its mind.
+
+The animation at the top is a replay of the latest training run. Your username appears here and in the CSV when you teach it something. A visitor's point counts three times as much as a seed point, and only each person's latest ten are used.
 
 </details>
-
----
 
 ## Selected work
 
-<table>
-<tr>
-<td width="50%" valign="top">
+**Donor ML Pipeline**<br>
+End-to-end pipeline: ingestion, cleaning, feature engineering, supervised and unsupervised modelling, and tracked evaluation runs.<br>
+<sub>Python, scikit-learn, Pandas, MLflow</sub>
 
-**🧪 Donor ML Pipeline**
+**CRM Chrome Extension**<br>
+Manifest V3 extension that injects a live CRM panel straight into Discord, so records and conversations stop living in two tabs.<br>
+<sub>TypeScript, Chrome APIs, React</sub>
 
-End-to-end pipeline: ingestion, cleaning, feature engineering, supervised + unsupervised modelling, and tracked evaluation runs.
+**Hackathon Leaderboard**<br>
+Scores participant engagement from submitted social links and ranks teams live during the event.<br>
+<sub>React, Node.js, PostgreSQL</sub>
 
-<sub>`Python` · `scikit-learn` · `Pandas` · `MLflow`</sub>
+## What I work with
 
-</td>
-<td width="50%" valign="top">
+| | |
+|:--|:--|
+| **Languages** | Python, TypeScript, JavaScript, C++, Java, Dart |
+| **ML and data** | PyTorch, TensorFlow, Keras, scikit-learn, NumPy, Pandas, Matplotlib, MLflow, Airflow, Power BI |
+| **Web and mobile** | React, React Native, Prisma, HTML |
+| **Data stores** | PostgreSQL, MySQL, MongoDB, SQLite, Firebase |
+| **Infrastructure** | Git, GitHub Actions, Nginx, Sentry |
+| **Learning now** | MLOps, model deployment, distributed systems |
 
-**🧩 CRM Chrome Extension**
+## Beyond the code
 
-Manifest V3 extension that injects a live CRM panel straight into Discord, so records and conversations stop living in two tabs.
+I care more about pipelines that survive a rerun than notebooks that demo well once. I also help organize hackathons and local tech events, usually as the person debugging the projector at 2am.
 
-<sub>`TypeScript` · `Chrome APIs` · `React`</sub>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**🏆 Hackathon Leaderboard**
-
-Scores participant engagement from submitted social links and ranks teams live during the event.
-
-<sub>`React` · `Node.js` · `PostgreSQL`</sub>
-
-</td>
-<td width="50%" valign="top">
-
-**➕ Everything else**
-
-Coursework, experiments, and things that didn't survive contact with a deadline.
-
-<sub>[Browse all repositories →](https://github.com/bodhana23?tab=repositories)</sub>
-
-</td>
-</tr>
-</table>
-
----
-
-## Toolkit
-
-<details open>
-<summary><b>Languages</b></summary>
-<br/>
-
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-
-</details>
-
-<details>
-<summary><b>Machine learning & data</b></summary>
-<br/>
-
-![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
-![MLflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue)
-![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=Apache%20Airflow&logoColor=white)
-![Power BI](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-
-</details>
-
-<details>
-<summary><b>Web, mobile & data stores</b></summary>
-<br/>
-
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white)
-![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
-![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34)
-
-</details>
-
-<details>
-<summary><b>Infrastructure & tooling</b></summary>
-<br/>
-
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
-![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white)
-![Sentry](https://img.shields.io/badge/sentry-%23362D59.svg?style=for-the-badge&logo=sentry&logoColor=white)
-
-</details>
-
----
-
-## By the numbers
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api?username=bodhana23&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&bg_color=0D0B1F&title_color=A277FF&icon_color=61FFCA&text_color=EDECEE" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.shion.dev/api?username=bodhana23&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&title_color=6E40C9&icon_color=1F9C6B&text_color=24292F" />
-  <img height="170em" src="https://github-readme-stats.shion.dev/api?username=bodhana23&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&theme=radical" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api/top-langs/?username=bodhana23&layout=compact&hide_border=true&langs_count=8&count_private=true&bg_color=0D0B1F&title_color=A277FF&text_color=EDECEE" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.shion.dev/api/top-langs/?username=bodhana23&layout=compact&hide_border=true&langs_count=8&count_private=true&title_color=6E40C9&text_color=24292F" />
-  <img height="170em" src="https://github-readme-stats.shion.dev/api/top-langs/?username=bodhana23&layout=compact&hide_border=true&langs_count=8&count_private=true&theme=radical" />
-</picture>
-
-<br/><br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=bodhana23&hide_border=true&background=0D0B1F&ring=A277FF&fire=FFCA85&currStreakLabel=A277FF&sideLabels=EDECEE&dates=8A87A8&stroke=241E45&currStreakNum=EDECEE&sideNums=EDECEE" />
-  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=bodhana23&hide_border=true&ring=6E40C9&fire=D97706&currStreakLabel=6E40C9" />
-  <img src="https://streak-stats.demolab.com/?user=bodhana23&hide_border=true&theme=radical" />
-</picture>
-
-</div>
-
----
-
-## A year of commits, in 3D
-
-<div align="center">
-  <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution calendar" width="100%" />
-  <br/>
-  <sub>Regenerated nightly by GitHub Actions.</sub>
-</div>
-
----
-
-<div align="center">
-  <sub>Thanks for scrolling. If something here overlaps with what you're building, my inbox is open.</sub>
-</div>
+I'm open to open-source ML tooling, developer productivity work and hackathon teams. The fastest way to reach me is [email](mailto:jayawickramabodhana@gmail.com). I answer.
