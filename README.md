@@ -47,11 +47,11 @@ Currently learning **MLOps**, **model deployment** and **distributed systems**.
 
 </div>
 
-## A year of commits
+## A year of work
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg">
-  <img src="./profile-3d-contrib/profile-season-animate.svg" width="100%" alt="3D calendar of the past year's GitHub contributions">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/year-dark.svg">
+  <img src="./assets/year-light.svg" width="100%" alt="3D calendar of the past year: 844 contributions, 611 from company work and 233 from public GitHub">
 </picture>
 
 ## Beyond the code
