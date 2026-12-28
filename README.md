@@ -24,11 +24,16 @@ Currently learning **MLOps**, **model deployment** and **distributed systems**.
 
 ## By the numbers
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/company-work-dark.svg">
+  <img src="./assets/company-work-light.svg" width="100%" alt="Company work, June to December 2026: 611 commits in private repositories, 144 active days, longest streak 12 days.">
+</picture>
+
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api?username=bodhana23&show_icons=true&include_all_commits=true&hide_border=true&border_radius=20&count_private=true&bg_color=1A202A&title_color=FF6A1A&icon_color=7B93FF&text_color=F0F3F8">
-  <img src="https://github-readme-stats.shion.dev/api?username=bodhana23&show_icons=true&include_all_commits=true&hide_border=true&border_radius=20&count_private=true&bg_color=EEF1F7&title_color=C2410C&icon_color=3F62F5&text_color=0B0D12" height="170" alt="GitHub stats">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api?username=bodhana23&show_icons=true&hide_rank=true&hide=stars&custom_title=Public%20GitHub&include_all_commits=true&hide_border=true&border_radius=20&count_private=true&bg_color=1A202A&title_color=FF6A1A&icon_color=7B93FF&text_color=F0F3F8">
+  <img src="https://github-readme-stats.shion.dev/api?username=bodhana23&show_icons=true&hide_rank=true&hide=stars&custom_title=Public%20GitHub&include_all_commits=true&hide_border=true&border_radius=20&count_private=true&bg_color=EEF1F7&title_color=C2410C&icon_color=3F62F5&text_color=0B0D12" height="170" alt="GitHub stats">
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api/top-langs/?username=bodhana23&layout=compact&langs_count=8&hide_border=true&border_radius=20&count_private=true&bg_color=1A202A&title_color=FF6A1A&icon_color=7B93FF&text_color=F0F3F8">
